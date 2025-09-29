@@ -1,0 +1,52 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-image: url('image/bgforlogout.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+h1 {
+    color: #d1d4d7;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 3em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#menu {
+    background-color: rgba(159, 155, 155, 0.8);
+    border: 1px solid #ccc;
+    padding: 13px; 
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 400px; 
+    margin: 0 auto; 
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+li a {
+    color: #d5d4d4;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    background-color: #535353;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+li a:hover {
+    background-color: #c2751d;
+}

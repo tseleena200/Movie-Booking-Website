@@ -1,0 +1,276 @@
+@import url("https://fonts.googleapis.com/css?family=Montserrat&display=swap");
+
+@import url("https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css");
+
+body {
+	font-family: "Arial", sans-serif;
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	background-color: #4f4e4e;
+	color: #333;
+	margin: 0;
+}
+
+* {
+	font-family: "Arial", sans-serif !important;
+	box-sizing: border-box;
+}
+
+* custom scroll bar */
+html::-webkit-scrollbar {
+  width: 0.5rem;
+  background: transparent;
+
+}
+
+html::-webkit-scrollbar-thumb {
+  background: var(--main-color);
+}
+
+
+
+/* css navbar start */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--body-color);
+  z-index: 100;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 10px 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.navbar.scroll {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #cd8d38;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 0 15px;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #cd8c38;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 10px;
+  top: 100%;
+  left: 0;
+  color: white;
+}
+
+.dropdown-content a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 5px 0;
+}
+
+.dropdown-content a:hover {
+  background-color: #777272;
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin-left: 10px;
+  color: white;
+  text-decoration: none;
+  border: 1px solid #cd8c38;
+  border-radius: 15px;
+  transition: background-color 0.3s ease-in-out;
+  background-color: #cd8c38;
+}
+
+.btn:hover {
+  background-color: #ef793e;
+}
+
+/* end of navbar */
+
+.movie-container {
+  /* margin: 40px 10px 5px 0; Adjusted margin */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+.movie-container label {
+  margin-bottom: 5px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 5px;
+  color: #000000;
+}
+
+.movie-container select {
+  appearance: none;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+.row-number {
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+.seat {
+  background-color: #a3754b;
+  height: 26px;
+  width: 40px;
+  margin: 5px;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: bold;
+}
+
+.selected {
+  background-color: #cb9800;
+}
+
+.occupied {
+  background-color: #a09b9b;
+}
+
+.seat:nth-of-type(2) {
+  margin-right: 20px;
+}
+
+.seat:nth-last-of-type(2) {
+  margin-left: 20px;
+}
+
+.seat:not(.occupied):hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.showcase .seat:not(.occupied):hover {
+  cursor: default;
+  transform: scale(1);
+}
+
+.showcase {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  background: rgba(0, 0, 0, 0.1);
+  padding: 5px 10px;
+  border-radius: 3px;
+  font-size: 1em;
+  color: #777;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+.showcase li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 10px;
+  color: #000000;
+  font-weight: 200;
+}
+
+.showcase li small {
+  margin-left: 3px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.screen {
+  background: #ebeaea;
+  height: 140px;
+  width: 100%;
+  margin-bottom: 10px;
+  transform: rotateX(-30deg);
+  box-shadow: 0 3px 8px rgba(17, 17, 17, 0.7);
+  margin-right: 20em;
+}
+
+p.text {
+  margin: 20px 0;
+  color: #efeeee;
+  font-size: 1.2rem;
+  margin-left: 5rem;
+}
+
+p.text span {
+  color: #cb5100;
+  font-weight: 600;
+  box-sizing: content-box;
+}
+.form-btn {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    
+ 
+  }
+
+.credits a {
+  color: #333;
+}
+

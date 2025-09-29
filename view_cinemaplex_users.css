@@ -1,0 +1,60 @@
+body {
+    background-image: url('image/bgforlogout.jpg');
+    background-image: url('image/bgforlogout.jpg');
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-position: center;
+color: white;
+font-family: Arial, sans-serif;
+
+}
+
+h1 {
+color: #cd8c38;
+text-align: center;
+}
+
+table {
+width: 80%; 
+margin: 0 auto; /* Center the table and add spacing from left and right */
+border-collapse: collapse;
+margin-top: 20px;
+}
+
+th, td {
+border: 1px solid white;
+padding: 10px;
+text-align: left;
+}
+
+th {
+background-color: #333;
+color: white;
+}
+
+tr:nth-child(even) {
+background-color: #444; 
+}
+
+tr:nth-child(odd) {
+background-color: #555; 
+}
+
+tr:nth-child(n+2):hover {
+background-color:   #cd8c38; 
+color: black;
+}
+a {
+    color: #ffffff; 
+    text-decoration: none; 
+    margin-right: 10px; 
+}
+
+a:hover {
+    text-decoration: underline; 
+}
+
+a:active {
+    color: #ff0000;
+}
